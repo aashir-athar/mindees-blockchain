@@ -1,17 +1,17 @@
 {
   "network": "mindees",
   "ticker": "MIND",
-  "height": 10746,
-  "head": "f31e40676c5b307b58b4f7f73b0b6a6bfd659478b43a3ce8d0b9584757ffe376",
-  "finalized_height": 10740,
-  "finalized_hash": "260c029a7bb40d9217d3cd886349999b61e40620dcaef1e887a0546ff3be4426",
+  "height": 10752,
+  "head": "b31a69506f648612b552e71afc5b2a9660d5a35403eb1204dddfcfad364ed038",
+  "finalized_height": 10744,
+  "finalized_hash": "039db2bffc2636b83e1214e5860ea279281fcd3190d4c228d46850eaf1870b02",
   "supply": 100000000000000,
   "max_supply": 100000000000000,
   "supply_ok": true,
   "validators": [
     "12s1K9RaX98vAa5pj3LY54FrsRpHu6Bbz3"
   ],
-  "updated_unix": 1798133410,
+  "updated_unix": 1798150059,
   "phase": "mainnet-bootstrap",
   "note": "Mindees mainnet, bootstrap phase: live and self-finalizing, but produced by a single GitHub-Actions validator and UNAUDITED -- MIND has no guaranteed value. Independent validators and an independent security audit are required before relying on this network for anything of value."
 }
